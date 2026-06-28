@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Pipeline</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Browser Pipeline</h1>
+      </header>
+
+      <section class="render-section">
+          <h2>How Browser Renders a Webpage</h2>
+
+          <div class="pipeline">
+            <div class="step">HTML</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="step">Parsing</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="step">Tokenization</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="step">DOM Tree</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="step">CSS</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="step">CSSOM Tree</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="merge">DOM + CSSOM</div>
+
+            <div class="arrow">↓</div>
+
+            <div class="render-tree">Render Tree</div>
+          </div>
+
+          <div class="result">Final Render Tree is Created</div>
+        </section>
+    </main>
+
+    <div class="ham-bug">
+      <div class="nav">
+        <i id="ham-bug" class="ri-menu-3-line"></i>
+      </div>
+      <div id="full">
+        <h4><a href="../index.html">Task Manager</a></h4>
+        <h4><a href="../EventPropagation/index.html">Event Propagation</a></h4>
+        <h4><a href="./index.html">Browser Pipeline</a></h4>
+        <i class="ri-close-line"></i>
+      </div>
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"
+      integrity="sha512-f6bQMg6nkSRw/xfHw5BCbISe/dJjXrVGfz9BSDwhZtiErHwk7ifbmBEtF9vFW8UNIQPhV2uEFVyI/UHob9r7Cw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"
+      integrity="sha512-AcqPGqrrAEtEwe+ADO5R8RbdFi7tuU7b/A2cJJH0Im0D18NRk5p5s4B3E5PMuO81KFw0ClN7J5SHVUJz7KOb0A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="head-left">
+          <h1>Task Manager</h1>
+        </div>
+        <div class="head-right">
+          <button id="theme-toggle" class="theme-toggle">
+            <span class="theme-icon">🌙</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="add-task-section">
+        <div class="form-card glass-card">
+          <h2 class="form-title">New Task</h2>
+
+          <form id="task-form" class="form-body">
+            <div class="field-group">
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="task-title"
+                  class="form-input"
+                  placeholder="Task title..."
+                  maxlength="80"
+                  autocomplete="off"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field-group field-row">
+              <div class="input-wrapper flex-1">
+                <textarea
+                  id="task-desc"
+                  class="form-input form-textarea"
+                  placeholder="Description..."
+                  rows="2"
+                ></textarea>
+              </div>
+
+              <div class="side-fields">
+                <div class="input-wrapper">
+                  <label for="task-priority" class="field-label"
+                    >Category</label
+                  >
+
+                  <select id="task-priority" class="form-input form-select">
+                    <option value="Study">📚 Study</option>
+                    <option value="Work">💼 Work</option>
+                    <option value="Personal">🏠 Personal</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span class="btn-icon">+</span>
+                Add Task
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="controls-bar">
+        <div class="control-all b">
+          <h3>All</h3>
+          <h3 class="all">0</h3>
+        </div>
+        <div class="control-active b">
+          <h3>Active</h3>
+          <h3 class="active">0</h3>
+        </div>
+        <div class="control-done b">
+          <h3>Done</h3>
+          <h3 class="done">0</h3>
+        </div>
+      </section>
+
+      <section class="tasks">
+        <!-- <div class="task-card">
+          <div class="task-detail">
+            <h3>Study</h3>
+            <p>Go and watch React Day 1 of Cohort 3.0</p>
+            <span class="priority">Study</span>
+          </div>
+          <div class="task-addon">
+            <span class="complete">✅</span>
+            <span class="edit">📝</span>
+            <span class="delete">🗑️</span>
+          </div>
+        </div> -->
+      </section>
+    </main>
+
+    <div class="ham-bug">
+      <div class="nav">
+        <i id="ham-bug" class="ri-menu-3-line"></i>
+      </div>
+      <div id="full">
+        <h4><a href="./index.html">Task Manager</a></h4>
+        <h4><a href="./EventPropagation/index.html">Event Propagation</a></h4>
+        <h4><a href="./BrowserPipeline/index.html">Browser Pipeline</a></h4>
+        <i class="ri-close-line"></i>
+      </div>
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"
+      integrity="sha512-f6bQMg6nkSRw/xfHw5BCbISe/dJjXrVGfz9BSDwhZtiErHwk7ifbmBEtF9vFW8UNIQPhV2uEFVyI/UHob9r7Cw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"
+      integrity="sha512-AcqPGqrrAEtEwe+ADO5R8RbdFi7tuU7b/A2cJJH0Im0D18NRk5p5s4B3E5PMuO81KFw0ClN7J5SHVUJz7KOb0A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
